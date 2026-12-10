@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://satya-madhumita.vercel.app/sitemap.xml
